@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "test-backstage-4"
+  description: "yd-devops-hub/test-backstage-repo-4"
+  annotations:
+    github.com/project-slug: "yd-devops-hub/test-backstage-4"
+spec:
+  type: "service"
+  owner: "group:default/backstage-test-team-2"
+  lifecycle: "experimental"
